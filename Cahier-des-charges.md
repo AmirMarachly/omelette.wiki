@@ -1,6 +1,9 @@
 ![](https://i.imgur.com/pW7K0Xp.png)
-Projet Comilateur
+
+Projet Compilateur
+
 <font size="4pt"><sup>*Semestre automne 2021*</sup></font>
+
 ###### tags: `Compilateur`
 
 # <font size="8pt"><b>Cahier des charges : </b></font>
