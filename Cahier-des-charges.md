@@ -102,8 +102,8 @@ Vrai :)
 ```    
 #### 2
 ```
-t prend 2 comme valeur.
-x prend 3 comme valeur.
+t vaut 2.
+x vaut 3.
 
 t est plus grand que 2 ?
 oui:
