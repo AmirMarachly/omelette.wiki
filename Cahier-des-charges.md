@@ -18,7 +18,7 @@ François Tièche
 
 ---
 
-[[_TOC_]]
+[TOC]
 
 ---
 
@@ -146,7 +146,14 @@ x prend 1 comme valeur, y prend 6 comme valeur.
 tant que x est plus petit que y alors si x est egale a y alors afficher x sinon rien puis incrementer x de 2.
 ```
 
-## 4. Points chauds
+## 5. Fonction et typage
+
+### 5.1 Fonctions
+
+- Une fonction est définie et ajouter en tant que mot réservé dans le dictionnaire `reserved_words`.
+
+
+## 6. Points chauds
 
 - Gestion des priorités d'opération
 - Gestion des conditions dans les boucles.
